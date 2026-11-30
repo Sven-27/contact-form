@@ -82,7 +82,7 @@
         />
         <p id="email-error" class="error text-preset-4">Please enter a valid email address</p>
       </div>
-      <fieldset class="input-fields choice-container">
+      <fieldset id="query-type" class="input-fields choice-container">
         <legend class="text-preset-4">Query Type <span>*</span></legend>
         <div class="choice">
           <input
@@ -114,7 +114,7 @@
             Support Request
           </label>
         </div>
-        <p id="query-error" class="error text-preset-4">Please select a query type Message</p>
+        <p id="query-error" class="error text-preset-4">Please select a query type</p>
       </fieldset>
       <div class="input-fields">
         <label 
@@ -128,6 +128,8 @@
           name="message"
           class="text-preset-3"
           aria-describedby="message-error"
+          required
+          aria-required="true"
         ></textarea>
         <p id="message-error" class="error text-preset-4">This field is required</p>
       </div>
@@ -137,6 +139,8 @@
           id="accept" 
           name="accept" 
           aria-describedby="accept-error"
+          required
+          aria-required="true"
         />
         <label 
           for="accept"
@@ -150,6 +154,7 @@
       <button 
         type="submit"
         class="text-preset-2"
+        onclick="submitForm(event)"
       >
         <span>Submit</span>
       </button>
