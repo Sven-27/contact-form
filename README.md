@@ -34,10 +34,6 @@ Users should be able to:
 ### What I learned
 
 I have learned to use the correct elements in the HTML and how to give the proper attributes so it can be properly used on screen readers. For example the aria attributes.
-With CSS i learned how the :has pseudo class works. For example with the check radio button. 
-With Javascript i paid attention that i created dynamic functions so they could be reused. 
-
-For examples, see below:
 
 ```html
 <div class="input-fields name-container-1">
@@ -60,12 +56,18 @@ For examples, see below:
 <p id="firstname-error" class="error text-preset-4">This field is required</p>
 </div>
 ```
+
+With CSS i learned how the :has pseudo class works. For example with the check radio button. 
+
 ```css
 &:has(input[type="radio"]:checked){
   background: var(--green-200);
   outline: 1px solid var(--green-600);
 }
 ```
+
+With Javascript i paid attention that i created dynamic functions so they could be reused. 
+
 ```js
 function validateInput(name, errorElement) {
   if (name.value === '') {
