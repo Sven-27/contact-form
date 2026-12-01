@@ -1,6 +1,6 @@
 # Frontend Mentor - Contact form solution
 
-(./design/contact-form.png)
+![Design preview for the Contact form coding challenge](./design/contact-form.png)
 
 ### The challenge
 
