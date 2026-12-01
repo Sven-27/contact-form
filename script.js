@@ -39,8 +39,8 @@ function validateInputEmail(email, errorElement) {
   } 
 }
 
-function validateInputAccept(checked, errorElement) {
-  if (checked.checked === false) {
+function validateInputRadio(general, support, errorElement) {
+  if (!general.checked && !support.checked) {
     errorElement.style.display = 'block';
     return false;
   } else {
@@ -49,8 +49,8 @@ function validateInputAccept(checked, errorElement) {
   }
 }
 
-function validateInputRadio(general, support, errorElement) {
-  if (!general.checked && !support.checked) {
+function validateInputAccept(checked, errorElement) {
+  if (checked.checked === false) {
     errorElement.style.display = 'block';
     return false;
   } else {
