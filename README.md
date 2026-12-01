@@ -33,7 +33,7 @@ Users should be able to:
 
 ### What I learned
 
-I have learned to use the correct elements in the HTML and how to give the proper attributes so it can be properly used on screen readers. For example the aria attributes
+I have learned to use the correct elements in the HTML and how to give the proper attributes so it can be properly used on screen readers. For example the aria attributes.
 With CSS i learned how the :has pseudo class works. For example with the check radio button. 
 With Javascript i paid attention that i created dynamic functions so they could be reused. 
 
@@ -82,5 +82,5 @@ function validateInput(name, errorElement) {
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/Sven-27)
 
