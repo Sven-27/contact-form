@@ -15,9 +15,9 @@
     <title>Contact form</title>
   </head>
   <body>
-    <div class="submit-message">
+    <div class="submit-message" aria-live="polite">
       <span class="text-preset-2">
-        <img src="./assets/images/icon-success-check.svg" alt="ïcon for a succes check" />  
+        <img src="./assets/images/icon-success-check.svg" alt="" />  
         Message Sent!
       </span>
       <p class="text-preset-4">Thanks for completing the form. We'll be in touch soon!</p>
@@ -38,6 +38,7 @@
           name="firstname"
           class="personal-info text-preset-3"
           aria-describedby="firstname-error"
+          aria-invalid="false"
           required
           aria-required="true"
         />
@@ -57,6 +58,7 @@
           name="lastname"
           class="personal-info text-preset-3"
           aria-describedby="lastname-error"
+          aria-invalid="false"
           required
           aria-required="true"
         />
@@ -76,6 +78,7 @@
           name="email"
           class="personal-info text-preset-3 input-email"
           aria-describedby="email-error"
+          aria-invalid="false"
           required
           aria-required="true"
           autocomplete="true"
@@ -91,6 +94,7 @@
             name="query-type"
             value="General Enquiry"
             aria-describedby="query-error"
+            aria-invalid="false"
           />
           <label 
             for="general"
@@ -106,6 +110,7 @@
             name="query-type"
             value="Support Request"
             aria-describedby="query-error"
+            aria-invalid="false"
           />
           <label 
             for="support"
@@ -128,6 +133,7 @@
           name="message"
           class="text-preset-3"
           aria-describedby="message-error"
+          aria-invalid="false"
           required
           aria-required="true"
         ></textarea>
@@ -139,6 +145,7 @@
           id="accept" 
           name="accept" 
           aria-describedby="accept-error"
+          aria-invalid="false"
           required
           aria-required="true"
         />
@@ -153,8 +160,8 @@
       <p id="accept-error" class="error check-error text-preset-4">To submit this form, please consent to being contacted</p>
       <button 
         type="submit"
+        id="submit-button"
         class="text-preset-2"
-        onclick="submitForm(event)"
       >
         <span>Submit</span>
       </button>

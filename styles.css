@@ -51,14 +51,14 @@
 /* Body MD (Regular) */
 .text-preset-3{
   font-size: 18px;
-  font-weight: regular;
+  font-weight: normal;
   line-height: 150%;
 }
 
 /* Body SM */
 .text-preset-4{
   font-size: 16px;
-  font-weight: regular;
+  font-weight: normal;
   line-height: 150%;
 }
 
@@ -77,7 +77,7 @@ input[type="radio"],
 input[type="checkbox"]{
   accent-color: var(--green-600);
   width: 16px;
-  hheight: 16px;
+  height: 16px;
   cursor: pointer;
 }  
 
@@ -251,7 +251,7 @@ body{
 
     .check-field{
       display: flex;
-      aiign-items: center;
+      align-items: center;
       margin-top: var(--s-400);
 
       @media only screen and (width > 600px){

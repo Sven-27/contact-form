@@ -1,4 +1,3 @@
-const errorMessage = document.querySelectorAll('.error');
 const firstName = document.getElementById('firstname');
 const firstNameError = document.getElementById('firstname-error');
 const lastName = document.getElementById('lastname');
@@ -13,15 +12,18 @@ const messageError = document.getElementById('message-error');
 const accept = document.getElementById('accept');
 const acceptError = document.getElementById('accept-error');
 const submitMessage = document.querySelector('.submit-message');
+const submitButton = document.getElementById('submit-button');
 
 function validateInput(name, errorElement) {
-  if (name.value === '') {
+  if (name.value.trim() === '') {
     errorElement.style.display = 'block';
     name.classList.add('error-border');
+    name.setAttribute('aria-invalid', 'true');
     return false;
   } else {
     errorElement.style.display = 'none';
     name.classList.remove('error-border');
+    name.setAttribute('aria-invalid', 'false');
     return true;
   }
 }
@@ -31,10 +33,12 @@ function validateInputEmail(email, errorElement) {
   if (!emailRegex.test(email.value)) {
     errorElement.style.display = 'block';
     email.classList.add('error-border');
+    email.setAttribute('aria-invalid', 'true');
     return false;
   } else {
     errorElement.style.display = 'none';
     email.classList.remove('error-border');
+    email.setAttribute('aria-invalid', 'false');
     return true;
   } 
 }
@@ -42,9 +46,13 @@ function validateInputEmail(email, errorElement) {
 function validateInputRadio(general, support, errorElement) {
   if (!general.checked && !support.checked) {
     errorElement.style.display = 'block';
+    general.setAttribute('aria-invalid', 'true');
+    support.setAttribute('aria-invalid', 'true');
     return false;
   } else {
     errorElement.style.display = 'none';
+    general.setAttribute('aria-invalid', 'false');
+    support.setAttribute('aria-invalid', 'false');
     return true;
   }
 }
@@ -52,9 +60,11 @@ function validateInputRadio(general, support, errorElement) {
 function validateInputAccept(checked, errorElement) {
   if (checked.checked === false) {
     errorElement.style.display = 'block';
+    checked.setAttribute('aria-invalid', 'true');
     return false;
   } else {
     errorElement.style.display = 'none';
+    checked.setAttribute('aria-invalid', 'false');
     return true;
   }
 }
@@ -86,7 +96,7 @@ function showSubmitMessage() {
   }
 }
 
-function submitForm(event){
+submitButton.addEventListener('click', function(event) {
   event.preventDefault();
   validateInput(firstName, firstNameError);
   validateInput(lastName, lastNameError);
@@ -95,4 +105,4 @@ function submitForm(event){
   validateInput(message, messageError);
   validateInputAccept(accept, acceptError);
   showSubmitMessage();
-}
+});
