@@ -19,6 +19,7 @@ function validateInput(name, errorElement) {
     errorElement.style.display = 'block';
     name.classList.add('error-border');
     name.setAttribute('aria-invalid', 'true');
+    name.focus();
     return false;
   } else {
     errorElement.style.display = 'none';
@@ -34,6 +35,7 @@ function validateInputEmail(email, errorElement) {
     errorElement.style.display = 'block';
     email.classList.add('error-border');
     email.setAttribute('aria-invalid', 'true');
+    email.focus();
     return false;
   } else {
     errorElement.style.display = 'none';
@@ -48,6 +50,7 @@ function validateInputRadio(general, support, errorElement) {
     errorElement.style.display = 'block';
     general.setAttribute('aria-invalid', 'true');
     support.setAttribute('aria-invalid', 'true');
+    general.focus();
     return false;
   } else {
     errorElement.style.display = 'none';
@@ -61,6 +64,7 @@ function validateInputAccept(checked, errorElement) {
   if (checked.checked === false) {
     errorElement.style.display = 'block';
     checked.setAttribute('aria-invalid', 'true');
+    checked.focus();
     return false;
   } else {
     errorElement.style.display = 'none';
