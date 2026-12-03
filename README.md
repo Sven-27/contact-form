@@ -1,6 +1,6 @@
 # Frontend Mentor - Contact form solution
 
-![Design preview for the Contact form coding challenge](./design/contact-form.png)
+![Design preview for the Contact form coding challenge](./images/contact-form.png)
 
 ### The challenge
 
@@ -19,6 +19,7 @@ Users should be able to:
 
 - Solution URL: (https://github.com/Sven-27/contact-form)
 - Live Site URL: (https://sven-27.github.io/contact-form/)
+- Frontend Mentor - (https://www.frontendmentor.io/profile/Sven-27)
 
 ## My process
 
@@ -84,5 +85,5 @@ function validateInput(name, errorElement) {
 
 ## Author
 
-- Frontend Mentor - (https://www.frontendmentor.io/profile/Sven-27)
+- Frontend Mentor - [@Sven-27] (https://www.frontendmentor.io/profile/Sven-27)
 
