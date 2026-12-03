@@ -84,5 +84,5 @@ function validateInput(name, errorElement) {
 
 ## Author
 
-- Frontend Mentor - [@Sven-27]
+- Frontend Mentor - (https://www.frontendmentor.io/profile/Sven-27)
 
